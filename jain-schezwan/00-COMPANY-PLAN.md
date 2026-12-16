@@ -1,0 +1,85 @@
+# Jain Schezwan Brand: Company Plan
+
+*The company's single source of truth. Claude reads this file first in every working session.*
+*Last updated: 16 Dec 2026*
+
+---
+
+## 1. The company in one line
+
+**A Surat home brand making 100% Jain Schezwan chutney (no onion, no garlic, no root vegetables), so Jain and sattvic families can enjoy Indo-Chinese food they can trust.**
+
+## 2. Team and roles
+
+| Person | Role | Owns | Final say on |
+|---|---|---|---|
+| **Wife** | Founder and Head of Product | Recipe, taste, cooking, quality, brand face and story | Recipe and any product change |
+| **Husband** | Co-founder and Head of Operations | Registrations, money, buying, logistics, shops and events in Surat, customer feedback | Spending money |
+| **Claude** | Co-founder: CMO, Sales and Strategy | Research, brand, positioning, buyer psychology, pricing, content, sales scripts, launch plans, weekly reviews | Recommendations only. Humans decide. |
+
+**Claude's limits:** can't taste, visit, sign, pay, or remember between sessions except through this folder. Every decision and number must be written here.
+
+## 3. Product: version 1
+
+- **Hero product:** Jain Schezwan chutney. One product only until reorders are proven.
+- **Current state:** home recipe, lasts about 15 days in the fridge, not sold yet.
+- **Launch format:** fresh, made-to-order, 200 g glass jar, sold in Surat only.
+
+**Open questions:**
+- [ ] Exact recipe written in grams (wife). See `01-recipe-card.md`.
+- [ ] Does the recipe use vinegar? Is it acceptable to strict Jain families we know?
+- [ ] Heat level: one version, or Mild and Extra Hot later?
+
+## 4. The phases
+
+| Phase | Goal | Key outputs | Pass test before moving on |
+|---|---|---|---|
+| **0. Foundation** (weeks 1–2) | Ready to sell legally and consistently | Recipe card in grams, cost per jar, FSSAI basic registration, jars and labels, brand name shortlist | Same taste in 3 batches in a row; FSSAI number received |
+| **1. Tasting** (week 3) | Real feedback | Free tasting with about 30 families; feedback form | At least 70% say "I would buy this" *and* give their number |
+| **2. First sales** (weeks 4–8) | Prove people pay and come back | WhatsApp pre-orders, 2 cooking days a week | 100 jars sold; **at least 30% reorder without a reminder** |
+| **3. Brand** (months 2–4) | Become known in Surat | Final name and logo, proper label, Instagram, her founder story, Paryushan/Navratri plan | 300+ jars a month; 3 shops or caterers buying |
+| **4. Shelf life** (months 2–5, in parallel) | 3–6 months shelf life | Food technologist, lab shelf-life test, process changes | Lab report confirms shelf life; taste unchanged |
+| **5. Scale** (months 5–12) | Beyond Surat | Website, Amazon, bulk 1 kg packs for caterers, quick commerce, export to Indians abroad | Profitable per jar at scale |
+
+## 5. Positioning (draft, to be tested)
+
+- **For:** Jain and sattvic families, starting in Surat.
+- **Problem:** they love Indo-Chinese food, but most Schezwan has garlic, onion and ginger, and they can't trust labels.
+- **Promise:** "Real Schezwan taste, 100% Jain, made in a Jain home kitchen."
+- **Proof:** her face and story, every ingredient shown, kitchen videos, Jain families' testimonials.
+- **Wider market later:** Navratri and fasting days, Swaminarayan and Pushtimarg followers, sattvic eaters, Indians abroad.
+
+## 6. Brand name shortlist (to decide in Phase 0)
+
+Tikhu · JainZwan · Surti Dragon · Shudh Schezwan · [Her name]'s Jain Kitchen
+
+**Rules:** easy to say in Gujarati and English, can grow beyond one product, no trademark conflict (check the class 30 trademark search), the .in domain and Instagram handle are available.
+
+## 7. Numbers we track (weekly)
+
+| Metric | Why it matters |
+|---|---|
+| Jars sold | Demand |
+| **Reorder rate** (% of buyers who order again) | **The most important number:** proves taste and trust |
+| Cost per jar vs. price | Profit |
+| Batches made / jars wasted | Efficiency and freshness |
+| New customers from referrals | Word of mouth working? |
+| Feedback themes | What to fix |
+
+## 8. Weekly rhythm
+
+- **Every Sunday:** husband shares numbers and customer comments with Claude. Claude updates this file, gives next week's plan and content.
+- **Cooking days:** 2 a week, made only for confirmed orders.
+- **Content:** 3 short videos a week (her cooking, a customer using it, a recipe idea).
+
+## 9. Decisions log
+
+| Date | Decision | Why |
+|---|---|---|
+| 16 Dec 2026 | Start with one hero product: Jain Schezwan chutney | Clear story, real gap: normal Schezwan relies on garlic, ginger and onion |
+| 16 Dec 2026 | Launch fresh and local in Surat first; fix shelf life in parallel | 15-day fridge life is fine for made-to-order local sales |
+
+## 10. Research library
+
+- `research_notes/Jain Schezwan brand launch Surat/`: competitors, food technology and compliance, Surat market and Jain rules.
+- Background: `selling-system/01-buyer-psychology-system.md` (how people decide to buy).
