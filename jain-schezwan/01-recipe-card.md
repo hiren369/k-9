@@ -19,6 +19,8 @@
 | 9 | Dry ginger powder (sonth), if used | | | | ⚠️ confirm acceptable |
 | 10 | Other: | | | | |
 
+**Never use (not Jain):** onion, garlic, fresh ginger, fresh turmeric, any root vegetable, and green leaves like coriander and spring onion (avoided in Chaturmas and Paryushan). Strict Jains also avoid **vinegar** (fermented) and honey.
+
 **Rule:** every bought ingredient (soy sauce, spice mixes, hing) must have its own label checked. Hidden garlic or onion powder in one ingredient breaks the "100% Jain" promise.
 
 ## Method

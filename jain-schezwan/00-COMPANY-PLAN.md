@@ -79,7 +79,16 @@ Tikhu · JainZwan · Surti Dragon · Shudh Schezwan · [Her name]'s Jain Kitchen
 | 16 Dec 2026 | Start with one hero product: Jain Schezwan chutney | Clear story, real gap: normal Schezwan relies on garlic, ginger and onion |
 | 16 Dec 2026 | Launch fresh and local in Surat first; fix shelf life in parallel | 15-day fridge life is fine for made-to-order local sales |
 
-## 10. Research library
+## 10. Key facts from research (16 Dec 2026)
+
+- **Competitor:** Ching's Secret Jain Schezwan, about ₹92 for 250 g, with preservatives (INS 202, 211) and about 12-month shelf life, sold everywhere. We **can't win on price**. We win on a stricter Jain recipe, trust, freshness and owning Surat/Gujarat and Instagram.
+- **Price reference:** Spice Story (Mumbai chutney brand, Shark Tank) sells at about ₹150 a jar.
+- **Food safety:** an oil-based chilli paste needs acidity of **pH 4.6 or lower** plus hot-filling for safe long shelf life (botulism risk). Strict Jains avoid vinegar, so a food technologist must find a Jain-acceptable acid and validate the process. **No shelf-stable sale before a lab and technologist validate it.**
+- **Label rule:** FSSAI claims rules (2018) don't allow "home-made" or "home cooked" on the label. Tell the story on social media and in person instead, after checking the advertising rules.
+- **Licence:** FSSAI basic registration. Reports say the limit rose to ₹1.5 crore turnover from April 2026 (unverified, check). GST on sauces is 5% since 22 Sept 2025.
+- **Wider audience:** Swaminarayan and Pushtimarg followers also avoid onion and garlic.
+
+## 11. Research library
 
 - `research_notes/Jain Schezwan brand launch Surat/`: competitors, food technology and compliance, Surat market and Jain rules.
 - Background: `selling-system/01-buyer-psychology-system.md` (how people decide to buy).
