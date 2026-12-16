@@ -78,6 +78,8 @@ Tikhu · JainZwan · Surti Dragon · Shudh Schezwan · [Her name]'s Jain Kitchen
 |---|---|---|
 | 16 Dec 2026 | Start with one hero product: Jain Schezwan chutney | Clear story, real gap: normal Schezwan relies on garlic, ginger and onion |
 | 16 Dec 2026 | Launch fresh and local in Surat first; fix shelf life in parallel | 15-day fridge life is fine for made-to-order local sales |
+| 16 Dec 2026 | Proposed launch price ₹149 / 200 g; 2-jar pack ₹279; 1 kg caterer pack later (to confirm after costing) | About 2× Ching's, in line with premium chutney brands; framed as about ₹15 a meal |
+| 16 Dec 2026 | Avoid "Shudh", "home-made", "natural" on labels; prefer a distinctive invented name plus "by [Name], Surat" | FSSAI claims rules; easier to trademark |
 
 ## 10. Key facts from research (16 Dec 2026)
 
@@ -90,5 +92,6 @@ Tikhu · JainZwan · Surti Dragon · Shudh Schezwan · [Her name]'s Jain Kitchen
 
 ## 11. Research library
 
+- **Full launch report:** `reports/Jain Schezwan brand launch Surat.md`
 - `research_notes/Jain Schezwan brand launch Surat/`: competitors, food technology and compliance, Surat market and Jain rules.
 - Background: `selling-system/01-buyer-psychology-system.md` (how people decide to buy).
