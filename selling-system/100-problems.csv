@@ -1,0 +1,101 @@
+id,business,daily_problem,tool_idea,engine,price_inr_month,competition
+1,Clinics,Patients forget follow-up visits,Auto WhatsApp follow-up reminders based on visit date and doctor's note,Remind,499,Low-Med
+2,Clinics,Patients lose or can't read handwritten prescriptions,Photo of prescription becomes a clear digital copy with medicine-time reminders for the patient,Capture,499,Low
+3,Clinics,Happy patients never leave Google reviews,Post-visit QR + WhatsApp review nudge,Remind,399,Med
+4,Clinics,Crowded waiting room and angry patients,Live queue number on WhatsApp: "You are #5 - come in 20 min",Track,599,Low
+5,Clinics,Outside lab reports scattered across WhatsApp,Patient report organizer that files photos by patient automatically,Capture,499,Low
+6,Dental clinics,Patients get a treatment quote and never come back,Treatment-plan follow-up sequence with simple explainer,Remind,799,Low
+7,Dental clinics,Patients don't understand procedures or costs,Auto-made treatment explainer PDF/video in Hindi or regional language,Generate,699,Low
+8,Dental clinics,6-monthly cleaning recalls forgotten,Recall reminder bot,Remind,399,Low-Med
+9,Dental clinics,Crown/denture orders with dental labs get lost,Shared lab-order tracker between clinic and lab,Track,499,Low
+10,Dental clinics,Installment payments for treatments are messy,Installment tracker with UPI payment reminders,Collect,399,Low
+11,Coaching institutes,Fee collection is late and reminders feel awkward,Polite fee reminders with UPI link and gentle escalation,Collect,499,Med
+12,Coaching institutes,Parents keep asking how their child is doing,Weekly auto progress report to parents on WhatsApp from test marks,Generate,699,Low
+13,Coaching institutes,Making test papers takes hours,Question paper + answer key generator by chapter in Hindi/English,Generate,799,Med
+14,Coaching institutes,Demo-class inquiries are not followed up,Inquiry-to-admission follow-up tracker,Remind,599,Low-Med
+15,Coaching institutes,Parents don't know when a child is absent,One-tap absence alert to parents,Remind,299,Low-Med
+16,Kirana stores,Products expire on the shelf,Expiry tracker from invoice photos with alerts before expiry,Track,199,Low
+17,Kirana stores,Reordering from distributors is done from memory,Voice note "low stock" list auto-sent as order to distributor on WhatsApp,Capture,199,Low
+18,Kirana stores,Customer WhatsApp orders are messy,WhatsApp order turned into packing list + bill,Capture,299,Med
+19,Kirana stores,Owner doesn't know which items actually make profit,Margin calculator from purchase bill photos,Calculate,199,Low
+20,Kirana stores,Festival offer posters take time,Daily festival/offer poster with shop name in local language,Generate,149,Med
+21,Restaurants,Food wasted from over-preparation,Daily prep-quantity predictor from past sales,Calculate,999,Low
+22,Restaurants,Bad reviews on Zomato/Swiggy/Google go unanswered,One place to reply to all reviews with suggested replies,Generate,699,Low-Med
+23,Restaurants,Ingredient prices change and margins disappear,Recipe costing that updates from purchase bills,Calculate,599,Low
+24,Restaurants,Staff shifts and attendance on paper,Simple roster + WhatsApp selfie attendance,Track,499,Med
+25,Restaurants,Aggregators take 20-30% commission on repeat customers,WhatsApp direct-order + loyalty for repeat customers,Capture,999,Med
+26,Salons,Appointment no-shows,Booking confirmation + reminder + small deposit link,Remind,499,Med
+27,Salons,First-time customers don't come back,"Due for your haircut/facial" reminder based on service cycle,Remind,399,Low
+28,Salons,Stylist commission calculation is messy,Daily commission calculator by stylist,Calculate,299,Low
+29,Salons,Products used in services aren't tracked,Backbar product usage tracker,Track,299,Low
+30,Salons,Before/after photos never used for marketing,Auto before/after collage + Instagram caption (with consent),Generate,399,Low-Med
+31,Gyms & yoga,Membership renewals missed,Renewal reminder with UPI link,Collect,499,Med
+32,Gyms & yoga,Members quietly drop out in month 2,Dropout alert from attendance so trainer can call,Track,699,Low
+33,Gyms & yoga,Personal-training sessions disputed,PT session counter shared with the client,Track,299,Low
+34,Gyms & yoga,Diet plans written by hand,Indian diet plan generator (veg/Jain/regional) for trainers,Generate,599,Low-Med
+35,Gyms & yoga,Trial visitors not converted,Trial follow-up sequence,Remind,399,Low
+36,Real estate brokers,Listings scattered across WhatsApp groups,Forward WhatsApp messages -> auto searchable listing sheet,Capture,799,Low
+37,Real estate brokers,Matching buyers to properties by memory,Buyer requirement <-> listing matcher with alerts,Track,799,Low
+38,Real estate brokers,Site visits not followed up,Site visit scheduler + feedback follow-up,Remind,499,Low
+39,Real estate brokers,Making property brochures takes time,One-click brochure/short video from property photos,Generate,499,Low-Med
+40,Real estate brokers,Landlord clients forget rent and agreement renewals,Rent + agreement renewal tracker,Remind,299,Med
+41,CA & accounting firms,Chasing clients for documents every month,Document collection bot with per-client checklist,Collect,999,Low-Med
+42,CA & accounting firms,Tracking deadlines across many clients,Client deadline calendar with auto client reminders,Remind,799,Med
+43,CA & accounting firms,Bank statement PDFs need to become Excel,Indian bank statement to Excel converter,Capture,599,Med
+44,CA & accounting firms,Drafting replies to tax/GST notices,Notice reply first-draft assistant,Generate,1499,Low-Med
+45,CA & accounting firms,Fee invoices to clients paid late,Retainer billing + reminders,Collect,499,Med
+46,Pharmacies,Expired stock losses,Expiry tracker + return-to-distributor reminders,Track,399,Low-Med
+47,Pharmacies,Chronic patients forget monthly refills,Refill reminder + home-delivery prompt,Remind,399,Low
+48,Pharmacies,Customers ask for items not in stock and leave,"Asked but not in stock" logger that feeds the next order,Capture,199,Low
+49,Pharmacies,Schedule H1 register kept on paper,Digital Schedule H1 register,Track,299,Low
+50,Pharmacies,Generic alternative lookup is slow,Pharmacist's generic-alternative lookup,Calculate,299,Med
+51,Schools & preschools,Daily homework/diary communication,One-tap daily class update to parents,Generate,999,Med
+52,Schools & preschools,Parents keep calling to ask where the bus is,Bus arrival alert from driver's phone,Track,999,Med
+53,Schools & preschools,Admission inquiries lost in season,Admission inquiry tracker,Remind,999,Low-Med
+54,Schools & preschools,Report cards made manually in Excel,Report card generator with remarks,Generate,799,Low-Med
+55,Schools & preschools,Event photos shared to the wrong parents,Face-matched photo sharing to each child's parents,Generate,699,Low
+56,Event planners & caterers,Guest count keeps changing,WhatsApp RSVP tracker for the client's guests,Capture,499,Low-Med
+57,Event planners & caterers,Quotations take hours,Menu/package quotation builder,Generate,599,Low
+58,Event planners & caterers,Vendor coordination chaos on event day,Shared event-day timeline + vendor checklist,Track,499,Low
+59,Event planners & caterers,Advance and balance payments tracking,Payment milestone tracker with reminders,Collect,299,Low
+60,Event planners & caterers,Wrong food quantities (waste or shortage),Catering quantity calculator per guest and menu,Calculate,299,Low
+61,Boutiques & tailors,Measurements kept in notebooks,Digital measurement book with photos,Track,199,Low-Med
+62,Boutiques & tailors,Delivery dates missed,Due-date tracker + "ready for pickup" WhatsApp,Remind,199,Low
+63,Boutiques & tailors,Sharing new designs with prices,Auto WhatsApp catalog from photos,Generate,299,Med
+64,Boutiques & tailors,Alteration requests forgotten,Alteration ticket tracker,Track,149,Low
+65,Boutiques & tailors,Fabric stock unknown,Fabric stock tracker (in meters),Track,199,Low
+66,Garages,Customers forget servicing,Service-due reminder by date/km,Remind,399,Low-Med
+67,Garages,Repair estimates approved over confusing calls,Photo-based estimate with one-tap approval link,Collect,499,Low
+68,Garages,Quoting spare-part prices,Parts price list built from supplier bills,Calculate,399,Low
+69,Garages,Job cards on paper,Digital job card + status updates to customer,Track,499,Med
+70,Garages,Insurance claim paperwork,Claim document checklist + photo pack,Collect,499,Low
+71,Hotels & homestays,Guest ID and police register paperwork,Guest ID capture + register generator,Capture,499,Low-Med
+72,Hotels & homestays,Room rates differ across booking sites,Simple rate parity checker,Track,799,Med
+73,Hotels & homestays,Housekeeping status confusion,Room status board via WhatsApp,Track,399,Low
+74,Hotels & homestays,Past guests never rebook directly,Past-guest direct rebooking offers,Remind,499,Low
+75,Hotels & homestays,Same guest questions all day (wifi/checkout/places),QR digital guest guide in multiple languages,Generate,299,Low
+76,Wholesalers & distributors,Retailer orders via calls and WhatsApp,WhatsApp order capture -> invoice,Capture,999,Med
+77,Wholesalers & distributors,Outstanding payments from retailers,Outstanding ageing + ledger reminders,Collect,799,Med
+78,Wholesalers & distributors,No proof salesmen visited shops,Salesman visit logger with location,Track,999,Med
+79,Wholesalers & distributors,Schemes/offers not communicated to retailers,Scheme broadcaster with images,Generate,499,Low
+80,Wholesalers & distributors,Returns and damaged goods untracked,Returns tracker,Track,499,Low
+81,Contractors & interior designers,Measurements to quotation takes days,Room measurement -> BOQ quotation generator,Generate,999,Low
+82,Contractors & interior designers,Clients can't visualise the design,AI room render from photo + chosen materials,Generate,999,Med
+83,Contractors & interior designers,Labour attendance and daily wages,Labour attendance + wage calculator,Calculate,399,Low-Med
+84,Contractors & interior designers,Material bought vs used on site,Site material tracker,Track,499,Low
+85,Contractors & interior designers,Clients want daily progress updates,Daily site photo report to client,Generate,399,Low
+86,Photographers,Clients take weeks to select photos,Client photo selection gallery,Capture,499,Med
+87,Photographers,Bookings and advances in a diary,Booking + advance tracker,Collect,299,Low-Med
+88,Photographers,No contracts -> disputes,Simple contract generator,Generate,199,Low
+89,Photographers,Culling thousands of photos,AI culling (blinks/blur/duplicates),Calculate,799,Med
+90,Photographers,Album design approvals drag on,Album proof approval link,Collect,399,Low
+91,Travel agents,Itineraries take hours,Itinerary + costing builder,Generate,799,Med
+92,Travel agents,Visa document collection per country,Visa document checklist + collection,Collect,499,Low
+93,Travel agents,Group trip payments,Group payment collection tracker,Collect,399,Low
+94,Travel agents,Customers call during trips with questions,Day-by-day trip WhatsApp assistant,Generate,599,Low
+95,Travel agents,No reviews or referrals after trips,Post-trip review + referral nudge,Remind,299,Low
+96,Diagnostic labs,Home sample collection scheduling,Collection slot + route scheduler,Track,999,Low-Med
+97,Diagnostic labs,Patients confused by reports,WhatsApp report delivery with plain-language guide (non-diagnostic),Generate,699,Low-Med
+98,Diagnostic labs,Patients miss repeat tests (e.g. HbA1c every 3 months),Repeat-test reminders,Remind,399,Low
+99,Diagnostic labs,Health checkup packages poorly marketed,Seasonal checkup campaign tool,Generate,499,Low-Med
+100,Diagnostic labs,Corporate health camp registrations,Health camp registration + report pack,Capture,999,Low
