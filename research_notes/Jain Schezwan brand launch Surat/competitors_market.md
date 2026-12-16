@@ -1,6 +1,6 @@
 # Competitive Landscape & Market: Jain (No Onion, No Garlic) Schezwan Chutney in India
 
-Research note: done Dec 2026. Direct fetches of amazon.in, flipkart.com and bigbasket.com were blocked in this session (the network allowlist did not include them), so prices, ratings and ingredients below come from search-result snippets and retailer pages as indexed. Treat every price as a dated snapshot. Review counts and star ratings could NOT be pulled for most listings. The 5-hour search limit was hit before the "scaled home brands" question could be researched fully.
+Research note: done Dec 2026. Direct fetches of amazon.in, flipkart.com and bigbasket.com were blocked in this session (the network allowlist did not include them), so prices, ratings and ingredients below come from search-result snippets and retailer pages as indexed. Treat every price as a dated snapshot. Review counts and star ratings could NOT be pulled for most listings. Research resumed after the search limit reset, and the scaled-brands and diaspora sections were completed.
 
 ## 1. Which brands sell Jain / no-onion-no-garlic Schezwan, and at what price, size, channel and quality?
 
@@ -126,16 +126,26 @@ There are several precedents, and the most relevant is Spice Story: a Mumbai D2C
 - Naagin hot sauce: three friends started from a "kitchen problem" and include a Jain SKU ("The Jainuine") in the range — [Startuppedia](https://startuppedia.in/startup-stories/how-three-friends-turned-a-kitchen-problem-into-naagin-indias-first-hot-sauce-startup-12435181)
 - Veeba scaled partly through no-preservative and no-onion-garlic options within a broad sauces range — [Flypup](https://www.flypup.co/post/how-veeba-rewrote-the-rules-of-sauces-and-spreads-in-india)
 
+- **Spice Story (Mumbai)**: a chutney-only D2C brand with 12 regional chutneys (e.g. Agra saunth, Kolkata kasundi), sold via its own site, Amazon, Flipkart, BigBasket, Milkbasket, Reliance and Spencer's. Raised ₹70 lakh from Namita Thapar on Shark Tank India S2 (aired Jan 2023; equity reported as 5%, while a fan blog says the ask was 2%). Unit price is about ₹150 and FY20 sales are about ₹1.5 crore (both from a fan blog, unverified). The founder left a corporate career, and the team tastes every batch — [The Better India](https://thebetterindia.com/309931/mumbai-soumyadeep-mukherjee-started-spice-story-sells-chutney-shark-tank-india); [YourStory 2022](https://yourstory.com/2022/06/d2c-startup-spice-story-taste-success-25x-growth); [Shark Tank India blog](https://sharktank-india.blogspot.com/2023/02/shark-tank-spice-story.html); [Indian Retailer](https://www.indianretailer.com/interview/retail-people/new-commerce/how-spice-story-making-chutneys-household-staple-food-offering)
+- **Circa (Yachika Chopra, Goa)**: launched April 2021 with ₹20,000 from home. Started an Instagram page and seeded free pickles to family and friends. Was earning about ₹1 lakh per month, still home-run (article date not confirmed, likely 2022–23) — [The Weekend Leader](https://www.theweekendleader.com/Success/3140/the-pickle-diary.html)
+- **FarmDidi**: a homemade pickle brand made by rural women, co-founded by Manjari Sharma. Reported ARR of ₹18 crore. Raised over $800K in seed funding after a TiE Mumbai pitch — [Food & Drink Innovations](https://fooddrinkinnovations.com/news-pr/from-tie-mumbai-stage-to-seed-success-farmdidi-raises-over-800000-to-empower-5000-rural-women/)
+- **Swetha Telugu Foods (Hyderabad, Muvva Pragati)**: started from a home kitchen. Reports over ₹100 crore annual turnover, 300+ women employees, and exports to 20+ countries (ETV Bharat feature, 2025, unaudited) — [ETV Bharat](https://www.etvbharat.com/en/!offbeat/from-homemade-pickles-to-a-rs-100-crore-empire-how-swetha-telugu-foods-rose-into-a-success-story-enn25050602075)
+- **Krishna Yadav (UP/Delhi)**: started with a few jars sold at the roadside and built a pickle business of about ₹5 crore — [The Better India](https://thebetterindia.com/358846/uttar-pradesh-krishna-yadav-pickle-business-delhi-earn-crores-woman-empowerment/)
+- **Repeat Gud (sauce brand, Shark Tank India S4, Ep 25)**: Isha Jhawar asked for ₹50 lakh for 5%. Anupam Mittal offered further money conditional on a ₹7 lakh monthly run-rate by March 2025. Final deal status is unclear — [CEOVine](https://www.ceovine.com/repeat-gud-secures-deal-on-shark-tank-india-season-4)
+- **Urmila Asher ("Gujju Ben na Nasta")**: an older Gujarati woman founder of a homemade snacks/pickles brand, and a well-known Gujarati precedent of a founder-face brand (details not fetched) — [Wikipedia](https://en.wikipedia.org/wiki/Urmila_Asher)
+
 ### Inferences
-- A wife-founder, family-recipe and Jain-community trust story fits the JhaJi playbook. Shark Tank exposure is a demand amplifier, not a requirement.
+- A wife-founder, family-recipe and Jain-community trust story fits the JhaJi, Spice Story and Gujju Ben playbook. Shark Tank exposure is a demand amplifier, not a requirement.
+- The typical path: start with friends, family and Instagram seeding (Circa), move to own site plus Amazon/Flipkart, then modern trade and quick commerce (Spice Story). Spice Story's ₹150 unit price for a regional chutney suggests consumers accept premium pricing for a "story" chutney well above Ching's ₹90.
 
 ### Gaps
-- Instagram-led growth case studies, launch pricing and CAC benchmarks for home chutney/pickle brands were not researched (search limit hit). This is a follow-up item.
-- 2024–2026 Inc42/YourStory coverage of new condiment D2C brands was not gathered.
+- Instagram CAC and conversion benchmarks for chutney brands were not found.
+- Verified revenue figures for most of these brands. Most are self-reported or from feature articles.
 
 ## Gaps summary: openings a Surat home brand could fill (inferred from the above)
 - **Authenticity gap:** the market leader is a factory product with INS 202/211 preservatives, cottonseed oil and celery. Small rivals use ginger. There is room for a "strict Jain" product (no root vegetables, no fresh ginger) with a cleaner label and a better oil (e.g. groundnut), backed by a visible Jain family kitchen.
 - **Trust gap:** no competitor found shows third-party Jain certification (Satvik or G-Label).
 - **Presence gap:** no strong Instagram-native or Surat/Gujarat-local Jain Schezwan brand appeared, apart from Surtiflavour's ready-to-eat Jain Schezwan rice.
+- **Competition note:** 365 Spicery (Mumbai) has a broad Jain range, including chutney powders (Rajkot, khaman, sandwich), a Jain momo chutney paste and a Jain Schezwan sauce. It is the closest specialist competitor, though seemingly small and B2B-leaning — [365 Spicery momo paste](https://365spicery.com/collections/jain-paste/products/jain-momo-chutney-paste-no-onion-no-garlic); [Jain Rajkot chutney powder](https://365spicery.com/products/jain-rajkot-chutney-powder-no-onion-no-garlic)
 - **Format gap:** the Jain Indo-Chinese range beyond chutney (Jain Manchurian gravy base, fried rice masala, chilli sauce, momo chutney) looks thin. Only scattered SKUs were found (365 Spicery, Surabhi, Boombay).
 - **Shelf-life constraint:** the current homemade version lasts about 15 days refrigerated, against about 12 months for Ching's and 6 months for White Light. Shelf-life extension (pH/acid, hot-fill, possibly preservative-light) is needed for e-commerce and diaspora channels. Local fresh delivery in Surat could be the starting channel.
