@@ -27,7 +27,7 @@
 
 **Open questions:**
 - [ ] Exact recipe written in grams (wife). See `01-recipe-card.md`.
-- [ ] Does the recipe use vinegar? Is it acceptable to strict Jain families we know?
+- [x] Vinegar: **not used** (confirmed 17 Dec 2026). Recipe is strict-Jain friendly on this point.
 - [ ] Heat level: one version, or Mild and Extra Hot later?
 
 ## 4. The phases
@@ -78,8 +78,10 @@ Tikhu · JainZwan · Surti Dragon · Shudh Schezwan · [Her name]'s Jain Kitchen
 |---|---|---|
 | 16 Dec 2026 | Start with one hero product: Jain Schezwan chutney | Clear story, real gap: normal Schezwan relies on garlic, ginger and onion |
 | 16 Dec 2026 | Launch fresh and local in Surat first; fix shelf life in parallel | 15-day fridge life is fine for made-to-order local sales |
-| 16 Dec 2026 | Proposed launch price ₹149 / 200 g; 2-jar pack ₹279; 1 kg caterer pack later (to confirm after costing) | About 2× Ching's, in line with premium chutney brands; framed as about ₹15 a meal |
+| 16 Dec 2026 | ~~Proposed launch price ₹149 / 200 g~~ (replaced 17 Dec) | — |
 | 16 Dec 2026 | Avoid "Shudh", "home-made", "natural" on labels; prefer a distinctive invented name plus "by [Name], Surat" | FSSAI claims rules; easier to trademark |
+| 17 Dec 2026 | No vinegar in the recipe | Strict Jains avoid vinegar; becomes a key difference vs. mass brands (to verify Ching's ingredients) |
+| 17 Dec 2026 | Lower entry price wanted. Plan: small fresh packs now (trial ~50 g and ~100 g); **sachets later** once shelf life is lab-validated and a co-packer is found. Final prices after costing | Founder wants lower price; sachets need room-temperature shelf life and machine sealing, which a home kitchen can't do safely yet |
 
 ## 10. Key facts from research (16 Dec 2026)
 
