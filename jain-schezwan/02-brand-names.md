@@ -54,3 +54,25 @@
 - [ ] Trademark search, class 30, on the IP India public search.
 - [ ] Instagram handle and .in domain available?
 - [ ] Wife's final choice: she is the face of the brand.
+
+---
+
+# Round 2 (21 Dec 2026): short, brandable, stretchable names
+
+*Founder feedback: round 1 names (Laal Jhatko, Dragon Ben) felt boring. Wanted: very short like Ching's, brandable, works for a future range (more chutneys, sauces, dips), inspired by a global word with an Indian twist.*
+
+| Name | Global inspiration → Indian twist | Range example | Feel |
+|---|---|---|---|
+| **NOLA** ⭐ | NOLA = New Orleans, world-famous for hot sauce → here **"NO LAsan"** | NOLA Schezwan · NOLA Green Chutney · NOLA Chilli Oil | Fun, global, story built in |
+| **SATVI** | Sattvic (pure, calm food) | SATVI Schezwan · SATVI Masalas · SATVI Snacks | Premium, wide range |
+| **TIKO** | Gujarati *tikhu* (spicy) + global feel like "Taco" | TIKO Schezwan · TIKO Hot Dip | Punchy, young |
+| **SURACHA** | Sriracha (global chilli sauce) + **Surat** | SURACHA Schezwan · SURACHA Chilli Sauce | Bold; best for spicy line; check legal risk |
+| **NOKO** | Japanese-sounding; **"NO KAnda"** | NOKO Schezwan · NOKO Mayo-style dip | Modern, clean |
+| **WOKIE** | Wok → Jain Indo-Chinese range | WOKIE Schezwan · WOKIE Manchurian · WOKIE Fried Rice Masala | Great for Chinese line, narrow beyond |
+| **ZESTA** | Zest | ZESTA Schezwan · ZESTA Chutneys | Modern, works abroad, less Indian |
+| **SAUCEE** | Saucy + Indian "-ee" ending | SAUCEE Schezwan · SAUCEE Dips | Playful |
+
+**Claude's recommendation:** 1. **NOLA** (meaning, story, range, very short). 2. **SATVI** (widest range). 3. **TIKO** (spicy, youthful).
+Tagline idea for NOLA: *"No lasan. No kanda. All flavour."*
+
+**Next:** trademark search (IP India, class 30), Instagram handle, .in domain, then the say-it-out-loud test.
