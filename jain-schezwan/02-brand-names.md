@@ -76,3 +76,21 @@
 Tagline idea for NOLA: *"No lasan. No kanda. All flavour."*
 
 **Next:** trademark search (IP India, class 30), Instagram handle, .in domain, then the say-it-out-loud test.
+
+---
+
+# Round 3 (21 Dec 2026): after taste check
+
+*Founder rejected round 2. Taste check: likes **person-style names like Ching's** and **Indian words with modern spelling**; loves **short and punchy** brands (Zomato, Lays, Uber, Bira).*
+
+| Name | Style | Meaning / story | Range | Tagline idea |
+|---|---|---|---|---|
+| **Chaska** ⭐ | Indian word | "Craving, an addictive taste" (once you try it, you're hooked) | Chaska Schezwan · Chaska Green Chutney · Chaska Chilli Oil | *"Ek baar chaska lag gaya, toh lag gaya."* |
+| **Kaki's** ⭐ | Person-style | Gujarati *kaki* (aunty): every family's favourite cook | Kaki's Schezwan · Kaki's Chutneys | *"Kaki's ni recipe, tamari thali ma."* |
+| **Tiku's** ⭐ | Person + Indian | Sounds like a cute nickname, from *tikhu* (spicy) | Tiku's Schezwan · Tiku's Hot Dips | *"Thodu tikhu, full Jain."* |
+| **Chakho** | Indian word | "Taste it!": an invitation | Chakho Schezwan · Chakho Chutneys | *"Bas ek baar chakho."* |
+| **Ba's** | Person-style | Gujarati *Ba* (grandma): trust and tradition | Ba's Schezwan · Ba's Pickles | *"Ba's no swaad."* |
+| **Masi's** | Person-style | *Masi* (mother's sister): the fun aunty | Masi's Schezwan · Masi's Dips | *"Masi's, extra pyaar wali."* |
+| **Tadqa** | Indian word | *Tadka* with a modern 'q' | Tadqa Schezwan · Tadqa Masalas | *"Har dish ma tadqa."* |
+
+**Claude's top 3:** Chaska, Kaki's, Tiku's.
