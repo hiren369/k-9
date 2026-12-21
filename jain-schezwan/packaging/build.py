@@ -14,11 +14,12 @@ VEG = "#1E8E3E"
 
 FONT_CSS = (
     "@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:"
-    "opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;600;700&display=swap');"
+    "opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;600;700&family=Caveat:wght@600;700&display=swap');"
     ".w{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-0.04em}"
     ".h{font-family:'Bricolage Grotesque',sans-serif;font-weight:600}"
     ".b{font-family:Inter,sans-serif;font-weight:400}"
     ".bb{font-family:Inter,sans-serif;font-weight:700}"
+    ".s{font-family:Caveat,cursive;font-weight:700}"
 )
 
 
@@ -119,10 +120,10 @@ def wrap():
     labels = ["No Onion", "No Garlic", "No Ginger", "No Vinegar"]
     for i, t in enumerate(labels):
         cx = a + 8.5 + i * 15
-        body.append(f'<circle cx="{cx}" cy="20" r="3.6" fill="none" stroke="{RED}" stroke-width="0.45"/>')
-        body.append(f'<line x1="{cx-2.5}" y1="22.5" x2="{cx+2.5}" y2="17.5" stroke="{RED}" stroke-width="0.45"/>')
-        body.append(f'<text x="{cx}" y="27" class="bb" font-size="1.8" fill="{INK}" text-anchor="middle">{t}</text>')
-    body.append(f'<text x="{a+b/2}" y="30.5" class="b" font-size="1.7" fill="{INK}" text-anchor="middle">Small-batch · Made in Surat · Keep refrigerated</text>')
+        body.append(f'<circle cx="{cx}" cy="19" r="3.4" fill="none" stroke="{RED}" stroke-width="0.45"/>')
+        body.append(f'<line x1="{cx-2.5}" y1="21.4" x2="{cx+2.4}" y2="16.6" stroke="{RED}" stroke-width="0.45"/>')
+        body.append(f'<text x="{cx}" y="25.4" class="bb" font-size="1.8" fill="{INK}" text-anchor="middle">{t}</text>')
+    body.append(f'<text x="{a+b/2}" y="31" class="s" font-size="3.6" fill="{RED}" text-anchor="middle">made with love by Shruti, Surat ♥</text>')
     # Panel C: mandatory info
     body.append(f'<line x1="{a+b}" y1="3" x2="{a+b}" y2="{h-3}" stroke="{RED}" stroke-width="0.25" stroke-dasharray="0.8 0.8"/>')
     body.append(info_block(a + b + 3, 6, "50 g"))
@@ -157,13 +158,15 @@ def sachet():
         f'<rect width="{w}" height="{seal}" fill="{INK}" opacity="0.12"/>',
         f'<rect y="{h-seal}" width="{w}" height="{seal}" fill="{INK}" opacity="0.12"/>',
         wordmark(6, 18, 8, fill=RED, anchor="start", chilli_fill=RED),
+        f'<text x="{w-6}" y="21.5" class="s" font-size="3.4" fill="{INK}" text-anchor="end">small batches, big chaska</text>',
         f'<text x="6" y="27" class="h" font-size="3.4" fill="{INK}">3 ways to get the chaska</text>',
     ]
     ways = ["1  Jain fried rice / noodles: 1 sachet per plate", "2  Sandwich or frankie: spread before toasting", "3  Surti twist: on locho, khaman, khakhra"]
     for i, t in enumerate(ways):
         back.append(f'<text x="6" y="{33 + i*4.4}" class="b" font-size="2.3" fill="{INK}">{t}</text>')
-    back.append(f'<line x1="6" y1="48" x2="{w-6}" y2="48" stroke="{RED}" stroke-width="0.3"/>')
-    back.append(info_block(6, 53, "10 g", fs=1.75, lh=2.6))
+    back.append(f'<text x="6" y="47" class="s" font-size="3.4" fill="{RED}">Hope you love it as much as my family does. — Shruti</text>')
+    back.append(f'<line x1="6" y1="49.5" x2="{w-6}" y2="49.5" stroke="{RED}" stroke-width="0.3"/>')
+    back.append(info_block(6, 54, "10 g", fs=1.75, lh=2.6))
     back.append(f'<rect x="{w-26}" y="{h-17}" width="20" height="8" fill="#fff" stroke="{INK}" stroke-width="0.2"/>')
     back.append(f'<text x="{w-16}" y="{h-12.4}" class="b" font-size="1.5" fill="{INK}" text-anchor="middle">Batch / date stamp</text>')
     gap = 8
@@ -195,6 +198,39 @@ def gift_box():
     return svg(w, h, "".join(body), "Chaska festive gift box front (200 x 90 mm)")
 
 
+# ---------- 4b. NOTE CARD from Shruti (90 x 55 mm, front + back) ----------
+def note_card():
+    w, h = 90, 55
+    gap = 6
+    front = [
+        f'<rect width="{w}" height="{h}" rx="3" fill="{CREAM}"/>',
+        f'<rect width="{w}" height="4" fill="{RED}"/>',
+        f'<text x="7" y="13" class="s" font-size="5.2" fill="{RED}">Hi, I\'m Shruti!</text>',
+    ]
+    note = ["I make every batch of Chaska myself, in small",
+            "batches in Surat. No onion, no garlic, no ginger,",
+            "no vinegar. Just the way I make it for my family.",
+            "Please tell me honestly how you liked it 🙏"]
+    for i, t in enumerate(note):
+        front.append(f'<text x="7" y="{21 + i*5}" class="s" font-size="3.6" fill="{INK}">{t}</text>')
+    front.append(f'<text x="{w-7}" y="{h-7}" class="s" font-size="4.6" fill="{RED}" text-anchor="end">— Shruti</text>')
+    front.append(wordmark(7, h - 6, 6, fill=RED, anchor="start", chilli_fill=RED))
+    back = [
+        f'<rect width="{w}" height="{h}" rx="3" fill="{RED}"/>',
+        f'<text x="7" y="11" class="h" font-size="4" fill="{CREAM}">3 ways to get the chaska</text>',
+    ]
+    ways = ["1  Jain fried rice / noodles", "2  Sandwich or frankie", "3  On locho, khaman, khakhra"]
+    for i, t in enumerate(ways):
+        back.append(f'<text x="7" y="{19 + i*5}" class="b" font-size="3" fill="{CREAM}">{t}</text>')
+    back.append(f'<rect x="{w-29}" y="{h-30}" width="22" height="22" fill="{CREAM}"/>')
+    back.append(f'<text x="{w-18}" y="{h-18.5}" class="b" font-size="2.2" fill="{INK}" text-anchor="middle">WhatsApp</text>')
+    back.append(f'<text x="{w-18}" y="{h-15.5}" class="b" font-size="2.2" fill="{INK}" text-anchor="middle">QR code</text>')
+    back.append(f'<text x="7" y="{h-14}" class="bb" font-size="2.8" fill="{SAFFRON}">Scan to order &amp; share feedback</text>')
+    back.append(f'<text x="7" y="{h-9}" class="b" font-size="2.6" fill="{CREAM}">+91 _____ _____</text>')
+    body = "".join(front) + f'<g transform="translate({w+gap},0)">' + "".join(back) + "</g>"
+    return svg(w * 2 + gap, h, body, "Note card from Shruti (90 x 55 mm, front and back)")
+
+
 # ---------- 5. Logo ----------
 def logo():
     w, h = 120, 50
@@ -208,6 +244,7 @@ FILES = {
     "chaska-50g-tub-wrap.svg": wrap,
     "chaska-10g-sachet.svg": sachet,
     "chaska-gift-box-front.svg": gift_box,
+    "chaska-note-card-shruti.svg": note_card,
 }
 
 
