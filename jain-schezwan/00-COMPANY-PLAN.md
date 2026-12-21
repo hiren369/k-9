@@ -83,6 +83,7 @@ Tikhu · JainZwan · Surti Dragon · Shudh Schezwan · [Her name]'s Jain Kitchen
 | 17 Dec 2026 | No vinegar in the recipe | Strict Jains avoid vinegar; becomes a key difference vs. mass brands (to verify Ching's ingredients) |
 | 17 Dec 2026 | Lower entry price wanted. Plan: small fresh packs now (trial ~50 g and ~100 g); **sachets later** once shelf life is lab-validated and a co-packer is found. Final prices after costing | Founder wants lower price; sachets need room-temperature shelf life and machine sealing, which a home kitchen can't do safely yet |
 | 21 Dec 2026 | Run a free sampling campaign ("Taste & Tell") before the lab test: 100 small packs, then track paid orders and reorders | Cheapest, fastest proof of demand; lab and shelf-life work only after the recipe is proven |
+| 21 Dec 2026 | **Brand name: Chaska** (product: Chaska Jain Schezwan Chutney) | Founders' choice after 3 rounds; short, punchy, Indian; 'chaska' = addictive craving, which matches our reorder strategy. Trademark search (class 30) still to do; consider a unique spelling if needed |
 
 ## 10. Key facts from research (16 Dec 2026)
 
